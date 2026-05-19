@@ -4494,7 +4494,7 @@ d3c7879f5f16ba009b0ab6728c1fb75a  PcbLib/ICs And Semiconductors THD.pretty/LEDLP
 7af8431d83a3c57aaf1ec93cc36ea05c  PcbLib/ICs And Semiconductors THD.pretty/LEDLP_DIALIGHT_515-1118F.kicad_mod
 d652d985e67b3bdc292e45d98626254a  PcbLib/ICs And Semiconductors THD.pretty/LEDLP_DIALIGHT_515-1192-00550F.kicad_mod
 306c0ab1c0356924de607351d8ce1283  PcbLib/ICs And Semiconductors THD.pretty/LED_3MM_RED_1C-2A.kicad_mod
-a6b534a00c60c2025ceb20235c5aa65b  PcbLib/ICs And Semiconductors THD.pretty/LEDLP_DIALIGHT_515-1230F.kicad_mod
+e154b07a3286d11629f28c842fb40119  PcbLib/ICs And Semiconductors THD.pretty/LEDLP_DIALIGHT_515-1230F.kicad_mod
 d78ddc6f47e8b36b6a83fd78a56c9b1e  PcbLib/ICs And Semiconductors THD.pretty/LEDLP_MENTOR_1270.1010.kicad_mod
 9e8dd5813fe8d8dfaba4b5656d4de7ed  PcbLib/ICs And Semiconductors THD.pretty/LEDLP_MENTOR_1276.1003.kicad_mod
 6d6f7b2d44f36e6fbaad351b4f5902b4  PcbLib/ICs And Semiconductors THD.pretty/LEDLP_MENTOR_1276.1004.kicad_mod
@@ -5906,6 +5906,9 @@ a75d09a465e9f903f872d87ce9059c93  PcbLib/Miscellaneous SMD.pretty/HIROSE_GT32-10
 99853def686ff972b8caffeead7fab1f  PcbLib/Miscellaneous SMD.pretty/HIROSE_GT32-4DP-1.5H(10).kicad_mod
 65f6cc1940fba2314586f170fa06cc3c  PcbLib/Miscellaneous SMD.pretty/HIROSE_ST60-24P(30).kicad_mod
 e7fa98440285e4b283b3f80dcf56cbfb  PcbLib/Miscellaneous SMD.pretty/HIROSE_U.FL-R-SMT-1.kicad_mod
+181432d3e8a2da0ba05b76e093d663f2  PcbLib/Miscellaneous SMD.pretty/HIROSE_ZE05-20DP-2H.kicad_mod
+aa8758a941dc219ce5b470654ec66790  PcbLib/Miscellaneous SMD.pretty/HIROSE_ZE05H-20DP-2H.kicad_mod
+d22cc3a6b152d7cd9b87f4bc24381b4a  PcbLib/Miscellaneous SMD.pretty/HIROSE_ZE05H-8DP-2H.kicad_mod
 524ae2e1b742193133ec00a843ddc0e5  PcbLib/Miscellaneous SMD.pretty/HIROSE_ZX360D-B-10P(30).kicad_mod
 f67cd12fac8fbe56f956f97e9210b0b4  PcbLib/Miscellaneous SMD.pretty/HIROSE_ZX60-B-5S(31).kicad_mod
 407d6a8729fbb4c414cb227c07182b66  PcbLib/Miscellaneous SMD.pretty/HIROSE_ZX62M-B-5P(30).kicad_mod
@@ -6641,9 +6644,9 @@ fa2170a35cf24ea31fc433a63528a8bc  PcbLib/PHOENIX THD.pretty/PHOENIX_1715789.kica
 2f54a79680d4f7096cf6096820d7169d  PcbLib/PHOENIX THD.pretty/PHOENIX_1715828.kicad_mod
 8798f9d0c049677afea37fe50a0ac605  PcbLib/PHOENIX THD.pretty/PHOENIX_1720929.kicad_mod
 5ad9436c79d0fa70e36aa1cfa492e0e6  PcbLib/PHOENIX THD.pretty/PHOENIX_1720932.kicad_mod
-59cd59b0010df4740127097de23eb3d7  PcbLib/PHOENIX THD.pretty/PHOENIX_1725656.kicad_mod
+f9bfdfdd271d8021fe0cbb7747d0acf0  PcbLib/PHOENIX THD.pretty/PHOENIX_1725656.kicad_mod
 141536bd524d835e4f8b85e9f30b9286  PcbLib/PHOENIX THD.pretty/PHOENIX_1725669.kicad_mod
-621108c5cac175d7f1823a37286f9994  PcbLib/PHOENIX THD.pretty/PHOENIX_1725672.kicad_mod
+7335b88dee505c0950f1090c8abfd46d  PcbLib/PHOENIX THD.pretty/PHOENIX_1725672.kicad_mod
 f4652a7d725d4ecaea8d7d9f3e096a90  PcbLib/PHOENIX THD.pretty/PHOENIX_1725685.kicad_mod
 1e4d93d4084b85fa77ff7e7b2dccf1b9  PcbLib/PHOENIX THD.pretty/PHOENIX_1725698.kicad_mod
 6621425568ee187e5b750f71a43ee35e  PcbLib/PHOENIX THD.pretty/PHOENIX_1725708.kicad_mod
@@ -9279,7 +9282,7 @@ ffc6e96fd926131735d81fb4db9ff53a  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_194217
 2a3ce7bc6ff33dcf21735841deb4f4c1  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_1942940000.kicad_mod
 ae0b3ec46821ae202bd1cc47dea439e8  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_2472090000.kicad_mod
 9c9edda1c24da99f8da50e54df4c87af  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_2472100000.kicad_mod
-8bb18495833d196fc969eff0a8e53d86  CERN.sqlite
+2c26ae293eaa3106191e145c0507a328  CERN.sqlite
 157cdc014a743f8754ceae70cae2c4ab  CERN_Linux.kicad_dbl
 bd20789409488d506a3ed663f07f1976  CERN_Windows.kicad_dbl
 652ff4ea08282416f87bdec4b9833205  sym-lib-table
