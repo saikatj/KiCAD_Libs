@@ -5907,6 +5907,7 @@ a75d09a465e9f903f872d87ce9059c93  PcbLib/Miscellaneous SMD.pretty/HIROSE_GT32-10
 65f6cc1940fba2314586f170fa06cc3c  PcbLib/Miscellaneous SMD.pretty/HIROSE_ST60-24P(30).kicad_mod
 e7fa98440285e4b283b3f80dcf56cbfb  PcbLib/Miscellaneous SMD.pretty/HIROSE_U.FL-R-SMT-1.kicad_mod
 181432d3e8a2da0ba05b76e093d663f2  PcbLib/Miscellaneous SMD.pretty/HIROSE_ZE05-20DP-2H.kicad_mod
+7733fad637ea0816333d84eeb0cb5e91  PcbLib/Miscellaneous SMD.pretty/HIROSE_ZE05-8DP-2H.kicad_mod
 aa8758a941dc219ce5b470654ec66790  PcbLib/Miscellaneous SMD.pretty/HIROSE_ZE05H-20DP-2H.kicad_mod
 d22cc3a6b152d7cd9b87f4bc24381b4a  PcbLib/Miscellaneous SMD.pretty/HIROSE_ZE05H-8DP-2H.kicad_mod
 524ae2e1b742193133ec00a843ddc0e5  PcbLib/Miscellaneous SMD.pretty/HIROSE_ZX360D-B-10P(30).kicad_mod
@@ -9282,7 +9283,7 @@ ffc6e96fd926131735d81fb4db9ff53a  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_194217
 2a3ce7bc6ff33dcf21735841deb4f4c1  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_1942940000.kicad_mod
 ae0b3ec46821ae202bd1cc47dea439e8  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_2472090000.kicad_mod
 9c9edda1c24da99f8da50e54df4c87af  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_2472100000.kicad_mod
-2c26ae293eaa3106191e145c0507a328  CERN.sqlite
+d1f643b9df0fe299c1222d05c2f80bab  CERN.sqlite
 157cdc014a743f8754ceae70cae2c4ab  CERN_Linux.kicad_dbl
 bd20789409488d506a3ed663f07f1976  CERN_Windows.kicad_dbl
 652ff4ea08282416f87bdec4b9833205  sym-lib-table
