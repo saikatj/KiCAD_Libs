@@ -1,9 +1,9 @@
-d27903227f3725a54f28211e742592a5  SchLib/Analog & Interface.kicad_sym
+a819479b7d6a77dbadb1d878c90fa9bd  SchLib/Analog & Interface.kicad_sym
 32a831914e6214d27a35ed1f58eaa048  SchLib/Batteries.kicad_sym
 2aaf88a382510631fc28291aebed5021  SchLib/Bonding.kicad_sym
 2d9d3f7541a2f9dd85e549d32b9bb3ee  SchLib/Capacitors.kicad_sym
 e0a353059286cf35b89d1a255324b726  SchLib/Connectors.kicad_sym
-2f4501df194e409c09460ebc88003266  SchLib/Crystals & Oscillators.kicad_sym
+046ea80cdef18e3af03b395816a79f30  SchLib/Crystals & Oscillators.kicad_sym
 34f58c460318acaf2e34f2af682def5f  SchLib/DC-DC Converters.kicad_sym
 22d4d44738bfbf4235dbe15fe1bf28b5  SchLib/Diodes.kicad_sym
 e5328f79b9b181f7be72ef91f7912942  SchLib/Fasteners & Fixings.kicad_sym
@@ -24,7 +24,7 @@ dd75be289cb2429074780d3edb88e34a  SchLib/Regulators.kicad_sym
 57f820af6cb118a94f13c066097097ce  SchLib/Resistors.kicad_sym
 92e20459a97184d2a535c6ce2900bfee  SchLib/Sensors.kicad_sym
 2ff154d04b83dcd3b207d82d0561bfcf  SchLib/Sockets.kicad_sym
-957c609f337af8ce144a8a90de595456  SchLib/Standard Logic.kicad_sym
+37cccbbda523e300f15509fdedb15d9b  SchLib/Standard Logic.kicad_sym
 bc5ae24a42a6702e7bd371172b47f9d1  SchLib/Switches.kicad_sym
 65a33bdbf821821ba4fcb735dc1ddbb0  SchLib/Transistors.kicad_sym
 cac7ecdb540cf709110cd7929912822b  PcbLib/3M SMD.pretty/3M_10236-2210PE.kicad_mod
@@ -1470,12 +1470,12 @@ fa9f324634d4b6d79d30caf495baefab  PcbLib/Fasteners & Fixings.pretty/HELLERMANNTY
 e88b36a84747afb90e4bf7a2709d8870  PcbLib/Fasteners & Fixings.pretty/PEM_KFS2-M2.kicad_mod
 ee72150434ca016e5b48024f1132a272  PcbLib/Fasteners & Fixings.pretty/PEM_KFS2-M3.kicad_mod
 61337fc3c86447a39868fbaa16d681b3  PcbLib/Fasteners & Fixings.pretty/PEM_KFS2-M4.kicad_mod
+19ccac32f03fd83f48470f766c2dae64  PcbLib/Fasteners & Fixings.pretty/PEM_SMTSO-M3-6ET.kicad_mod
+ab94961c9d65cb2e087ede41d7c76ad2  PcbLib/Fasteners & Fixings.pretty/PEM_SMTSO-M3-6ET_a.kicad_mod
 0353353fefd17726c0aeb526037cf9d6  PcbLib/Fasteners & Fixings.pretty/PEM_SMTSOB-M2-2ET.kicad_mod
 b5bebcb098a3ab3955386f18f23cbbd2  PcbLib/Fasteners & Fixings.pretty/PEM_SMTSOB-M2-2ET_a.kicad_mod
 bb299d8fd40a08d0c15c7034284bc6e2  PcbLib/Fasteners & Fixings.pretty/PEM_SMTSOB-M3-2ET.kicad_mod
 efc37b3207d8b80077d3f230b5d028c9  PcbLib/Fasteners & Fixings.pretty/PEM_SMTSOB-M3-2ET_a.kicad_mod
-a96e4b3e6b528a51e52c57add2d0db3b  PcbLib/Fasteners & Fixings.pretty/PEM_SMTSOB-M3-6ET.kicad_mod
-959edddea7ae34c720b2adcf7c8325bf  PcbLib/Fasteners & Fixings.pretty/PEM_SMTSOB-M3-6ET_a.kicad_mod
 48b17c7678990e57e7aace4856b4a154  PcbLib/Fasteners & Fixings.pretty/RICHCO_AL3.kicad_mod
 b0519e3ba1e48ff6a05ec300d508e93d  PcbLib/Fasteners & Fixings.pretty/RICHCO_VMCG-50-MPBK-K.kicad_mod
 0beb458ab4532dbe77d90da95b10dd50  PcbLib/Fasteners & Fixings.pretty/RICHCO_VMCGN65-M3-L-K.kicad_mod
@@ -4694,6 +4694,7 @@ c625baadb3ef6f743defb28720bc8a37  PcbLib/ICs And Semiconductors THD.pretty/ONSEM
 42c11855a5a5d2bd8d7588f2a116f931  PcbLib/ICs And Semiconductors THD.pretty/ONSEMI_SIP14HZ.kicad_mod
 4090024fb83ea401849ab32cf11ad878  PcbLib/ICs And Semiconductors THD.pretty/OSCDIP14-300_L2080T1320H598-4A.kicad_mod
 8ad8d751668bfb484b0ef4554b0d1abc  PcbLib/ICs And Semiconductors THD.pretty/OSC_ABRACON_ACH.kicad_mod
+f1c6709c0f376b43e62b471cf8dd85ce  PcbLib/ICs And Semiconductors THD.pretty/OSC_ABRACON_AOCJY1 - duplicate.kicad_mod
 1ff9e6400cee27bd92c0ed1009a602d8  PcbLib/ICs And Semiconductors THD.pretty/OSC_ABRACON_AOCJY1.kicad_mod
 4ae84cd42450f2fd527004c8a2b331c4  PcbLib/ICs And Semiconductors THD.pretty/OSC_AXTAL_AXIOM45.kicad_mod
 24f342e130071163d7b32b91cdcf58d5  PcbLib/ICs And Semiconductors THD.pretty/OSC_CONNOR-WINFIELD_OH100.kicad_mod
@@ -7458,6 +7459,7 @@ fdbb3168c74508ab9b299320c69bddd2  PcbLib/Resistors THD.pretty/RES_VISHAY_CMF65.k
 b584d1e8a14743fae09fa0a8bb4c62e9  PcbLib/Resistors THD.pretty/RES_VISHAY_MC.kicad_mod
 1cc641a21289f4fa8ffcce6f28ab52fb  PcbLib/Resistors THD.pretty/RES_VISHAY_MRA-10.kicad_mod
 aaec4e3940ab2d42e7618cce1a6a0131  PcbLib/Resistors THD.pretty/RES_VISHAY_MRA-12.kicad_mod
+be949ab1ce05752818ba202452650a27  PcbLib/Resistors THD.pretty/RES_VISHAY_PAC01.kicad_mod
 a92a6963e1ff0b49fdf993987e637d9b  PcbLib/Resistors THD.pretty/RES_VISHAY_PAC05.kicad_mod
 38c2110ba1f4ede535cd299072b462e5  PcbLib/Resistors THD.pretty/RES_VISHAY_PTF56.kicad_mod
 a96d7e3b8529bfe56c8833cd4865acea  PcbLib/Resistors THD.pretty/RES_VISHAY_PTF56_V.kicad_mod
@@ -9283,7 +9285,7 @@ ffc6e96fd926131735d81fb4db9ff53a  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_194217
 2a3ce7bc6ff33dcf21735841deb4f4c1  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_1942940000.kicad_mod
 ae0b3ec46821ae202bd1cc47dea439e8  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_2472090000.kicad_mod
 9c9edda1c24da99f8da50e54df4c87af  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_2472100000.kicad_mod
-d1f643b9df0fe299c1222d05c2f80bab  CERN.sqlite
+e64505f1d5f828f66fde33b4f24931ab  CERN.sqlite
 157cdc014a743f8754ceae70cae2c4ab  CERN_Linux.kicad_dbl
 bd20789409488d506a3ed663f07f1976  CERN_Windows.kicad_dbl
 652ff4ea08282416f87bdec4b9833205  sym-lib-table

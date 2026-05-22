@@ -1,4 +1,4 @@
-(footprint "PEM_SMTSOB-M3-6ET_a"
+(footprint "PEM_SMTSO-M3-6ET_a"
 	(version 20241229)
 	(generator "pcbnew")
 	(generator_version "9.0")
@@ -7,7 +7,7 @@
 	(property "Reference" "REF**"
 		(at 0 -4.25 0)
 		(layer "F.SilkS")
-		(uuid "08324035-d78b-4697-9a85-5fa0ece70252")
+		(uuid "ec3d29dc-6908-44b2-ab9e-dad5f2d774aa")
 		(effects
 			(font
 				(size 1 1)
@@ -15,10 +15,10 @@
 			)
 		)
 	)
-	(property "Value" "PEM_SMTSOB-M3-6ET_a"
+	(property "Value" "PEM_SMTSO-M3-6ET_a"
 		(at 0 4.25 0)
 		(layer "F.Fab")
-		(uuid "9ce0a587-4b59-44a8-b903-1f9b747348e8")
+		(uuid "d3591867-bbe6-48a6-94b8-83c8618754ba")
 		(effects
 			(font
 				(size 1 1)
@@ -30,7 +30,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ec6a0c6a-e2da-407f-b10f-69a9e9e616a9")
+		(uuid "27e5d112-17bc-4a3b-93f8-48ced3b95a53")
 		(effects
 			(font
 				(size 1 1)
@@ -42,7 +42,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6f8f5329-2b80-497d-9dd3-89ed297ab13d")
+		(uuid "7b59c958-f30c-489b-8195-d4f88b251ef4")
 		(effects
 			(font
 				(size 1 1)
@@ -60,7 +60,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "bf37c6d3-b356-42d0-a1f1-d02882378b3b")
+		(uuid "9f3496d0-a3af-46cc-9de9-f0c5597d4319")
 	)
 	(fp_poly
 		(pts
@@ -72,7 +72,7 @@
 		)
 		(fill yes)
 		(layer "F.Paste")
-		(uuid "0f5bf8af-9e51-4023-8005-76ecf70790be")
+		(uuid "c2563776-357c-43e2-9a60-c3922a8375df")
 	)
 	(fp_poly
 		(pts
@@ -84,7 +84,7 @@
 		)
 		(fill yes)
 		(layer "F.Paste")
-		(uuid "bc228c5e-18c0-4129-af96-3bff237c5aa6")
+		(uuid "49d05712-9d25-4c82-9f37-02afb9a86c56")
 	)
 	(fp_poly
 		(pts
@@ -96,7 +96,7 @@
 		)
 		(fill yes)
 		(layer "F.Paste")
-		(uuid "7ffdda51-96c4-405a-81dc-7ca59c2aaf1d")
+		(uuid "85955c2e-14c4-49fd-80db-2690bd5a0b66")
 	)
 	(fp_poly
 		(pts
@@ -108,7 +108,7 @@
 		)
 		(fill yes)
 		(layer "F.Paste")
-		(uuid "ca020577-9af0-4312-9ded-40f1fc70cf5e")
+		(uuid "bcd1a665-c3e1-44f6-adc3-1f85095e7057")
 	)
 	(fp_line
 		(start -0.5 0)
@@ -118,7 +118,7 @@
 			(type solid)
 		)
 		(layer "Cmts.User")
-		(uuid "1ac203ce-fba6-4686-976c-04b4808d1e72")
+		(uuid "7661bbc2-0aae-42fd-b8af-4f0f27457ee2")
 	)
 	(fp_line
 		(start 0 0)
@@ -128,7 +128,7 @@
 			(type solid)
 		)
 		(layer "Cmts.User")
-		(uuid "5f128634-a5a1-4d6a-acdb-55c6cd3975c7")
+		(uuid "148beafb-f7aa-4bc3-9aa7-168b89560fdc")
 	)
 	(fp_line
 		(start 0 0)
@@ -138,7 +138,7 @@
 			(type solid)
 		)
 		(layer "Cmts.User")
-		(uuid "3a30d1ab-4f77-4574-bc7c-76504ab08fec")
+		(uuid "ae1c0cf0-de67-49c3-9ac3-db8b51c66f38")
 	)
 	(fp_line
 		(start 0 0.5)
@@ -148,7 +148,7 @@
 			(type solid)
 		)
 		(layer "Cmts.User")
-		(uuid "0c4079e9-a87b-4b78-8748-c4d965277c6c")
+		(uuid "c5eb67b2-73f2-4f9c-b533-63eb3a3a3e9b")
 	)
 	(fp_circle
 		(center 0 0)
@@ -159,7 +159,7 @@
 		)
 		(fill no)
 		(layer "Cmts.User")
-		(uuid "af3e68fe-2f74-4fb3-b55a-4fce0d930ce9")
+		(uuid "d73c366a-3cfb-433a-b808-ec913aeb145b")
 	)
 	(fp_circle
 		(center 0 0)
@@ -170,7 +170,7 @@
 		)
 		(fill no)
 		(layer "Cmts.User")
-		(uuid "0832dbe3-0b3c-489b-926c-e164de134605")
+		(uuid "9ce8bf85-86ca-49a9-8d05-d7b36fd6b9ca")
 	)
 	(fp_circle
 		(center 0 0)
@@ -181,7 +181,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "c43bb33d-b94f-4d7c-a2bb-da05bc1e59c6")
+		(uuid "20404829-6032-44d7-acb2-b10b344e840d")
 	)
 	(fp_circle
 		(center 0 0)
@@ -192,7 +192,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "c9e57a37-585c-4e7a-b72c-d190e7fde2df")
+		(uuid "ec710946-48b6-4320-9233-156076a5098f")
 	)
 	(pad "1" thru_hole circle
 		(at 0 0)
@@ -201,7 +201,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(thermal_bridge_angle 90)
-		(uuid "d2e79855-444b-4afa-bae2-5b8790e79709")
+		(uuid "424387a1-cae9-4d41-9973-126ecbc19458")
 	)
 	(embedded_fonts no)
 	(model "${CERN_3DMODEL_DIR}/PEM_SMTSO-M3-6ET.stp"
