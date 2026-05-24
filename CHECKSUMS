@@ -3,7 +3,7 @@ a819479b7d6a77dbadb1d878c90fa9bd  SchLib/Analog & Interface.kicad_sym
 2aaf88a382510631fc28291aebed5021  SchLib/Bonding.kicad_sym
 2d9d3f7541a2f9dd85e549d32b9bb3ee  SchLib/Capacitors.kicad_sym
 e0a353059286cf35b89d1a255324b726  SchLib/Connectors.kicad_sym
-046ea80cdef18e3af03b395816a79f30  SchLib/Crystals & Oscillators.kicad_sym
+09646786f141849c3d9892cf63225423  SchLib/Crystals & Oscillators.kicad_sym
 34f58c460318acaf2e34f2af682def5f  SchLib/DC-DC Converters.kicad_sym
 22d4d44738bfbf4235dbe15fe1bf28b5  SchLib/Diodes.kicad_sym
 e5328f79b9b181f7be72ef91f7912942  SchLib/Fasteners & Fixings.kicad_sym
@@ -5997,6 +5997,7 @@ fddf1acff62e5b6a8a7fc537a8588951  PcbLib/Miscellaneous SMD.pretty/ROSENBERGER_19
 317cdf00b797dddb3cbce0356f63cb2c  PcbLib/Miscellaneous SMD.pretty/ROSENBERGER_19S141-40ML5.kicad_mod
 b49369674cfea39c2476bdc76c666c39  PcbLib/Miscellaneous SMD.pretty/ROSENBERGER_99CI106-030L5.kicad_mod
 130cea3d1b97fc1ac3979b917f3eac3c  PcbLib/Miscellaneous SMD.pretty/ROSENBERGER_99CI106-030L5_Receptacle.kicad_mod
+2f6c1b448ecaad3fd14482eb8dd583d7  PcbLib/Miscellaneous SMD.pretty/SAME_SKY_UJC-H-G-SMT-2-P6.kicad_mod
 baf98809d326cb108626d02f719c854e  PcbLib/Miscellaneous SMD.pretty/SFP_PCB_EDGE.kicad_mod
 170300a6baf9ddccd47dd6970b59d629  PcbLib/Miscellaneous SMD.pretty/SULLINS_EBC05MMWD_a.kicad_mod
 d1e39af04d825f712ff97b3f980da8fa  PcbLib/Miscellaneous SMD.pretty/SULLINS_GRPB012VWQS-RC.kicad_mod
@@ -9285,7 +9286,7 @@ ffc6e96fd926131735d81fb4db9ff53a  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_194217
 2a3ce7bc6ff33dcf21735841deb4f4c1  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_1942940000.kicad_mod
 ae0b3ec46821ae202bd1cc47dea439e8  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_2472090000.kicad_mod
 9c9edda1c24da99f8da50e54df4c87af  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_2472100000.kicad_mod
-e64505f1d5f828f66fde33b4f24931ab  CERN.sqlite
+4d78b90f04720d984638641108f23cb1  CERN.sqlite
 157cdc014a743f8754ceae70cae2c4ab  CERN_Linux.kicad_dbl
 bd20789409488d506a3ed663f07f1976  CERN_Windows.kicad_dbl
 652ff4ea08282416f87bdec4b9833205  sym-lib-table
