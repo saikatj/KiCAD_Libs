@@ -1,13 +1,13 @@
 (footprint "IND_MURATA_LQH3NPN"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "Chip Inductor, 3.00mm L X 3mm W X 1.20mm H, MURATA LQH3NPN Series")
 	(property "Reference" "REF**"
 		(at 0 -2.575 0)
 		(layer "F.SilkS")
-		(uuid "e3046cc4-e06e-4d03-b1ea-976f95da7c51")
+		(uuid "33ed5466-eaba-4189-8a34-0246c0e157c9")
 		(effects
 			(font
 				(size 1 1)
@@ -18,7 +18,7 @@
 	(property "Value" "IND_MURATA_LQH3NPN"
 		(at 0 2.575 0)
 		(layer "F.Fab")
-		(uuid "0553550b-261e-45b5-98f2-0675d0d95537")
+		(uuid "adcc10c2-d6ee-41ea-b5bf-5fcace05a83c")
 		(effects
 			(font
 				(size 1 1)
@@ -30,7 +30,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9bde3f60-aa41-414a-893d-f5ce5bb4fb9b")
+		(uuid "7ef7a464-78c3-4a5c-b400-2c1e489aecea")
 		(effects
 			(font
 				(size 1 1)
@@ -42,7 +42,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "61917dd1-44da-4684-bbd9-187faa0302a1")
+		(uuid "963bcfa4-fb51-4287-86b2-3af9e2e88721")
 		(effects
 			(font
 				(size 1 1)
@@ -50,6 +50,8 @@
 			)
 		)
 	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start 0 1.6)
 		(end 0 -1.6)
@@ -58,7 +60,18 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "0fa72414-f836-45b0-a704-48e8373ad7c2")
+		(uuid "5412d861-5d41-4af1-9221-b3e3f4a652d4")
+	)
+	(fp_rect
+		(start -2.196606 -1.850366)
+		(end 2.207637 1.84781)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "6751251a-8f2d-482f-a232-b9254dff2c46")
 	)
 	(fp_line
 		(start -1.6 -1.6)
@@ -68,7 +81,7 @@
 			(type solid)
 		)
 		(layer "Cmts.User")
-		(uuid "25ab15fe-373a-47a4-97eb-76c515957e67")
+		(uuid "eadfb90b-4620-4ab8-95b8-d5f5b6ef4268")
 	)
 	(fp_line
 		(start -1.6 1.6)
@@ -78,7 +91,7 @@
 			(type solid)
 		)
 		(layer "Cmts.User")
-		(uuid "e3e1652d-68a2-438d-bd51-7f32760424ea")
+		(uuid "c27d6adf-076c-4239-a1cd-150775410ef7")
 	)
 	(fp_line
 		(start -1.6 1.6)
@@ -88,7 +101,7 @@
 			(type solid)
 		)
 		(layer "Cmts.User")
-		(uuid "322198b9-7df6-4d07-a92e-43e2ca771522")
+		(uuid "61e11302-be5d-43d3-8cc7-b5ace1198e73")
 	)
 	(fp_line
 		(start 1.6 1.6)
@@ -98,7 +111,7 @@
 			(type solid)
 		)
 		(layer "Cmts.User")
-		(uuid "f2c4e5df-4607-4b6c-8c4a-30e0bed9dc1a")
+		(uuid "b03b1317-c641-42d5-bbcd-8370fc782d29")
 	)
 	(fp_line
 		(start -2.2 -1.85)
@@ -108,7 +121,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "8cc51eb8-be09-4817-86e8-de9c62cf7f1e")
+		(uuid "adf0780a-bdbb-4bdc-be61-a34123c359fe")
 	)
 	(fp_line
 		(start -2.2 1.85)
@@ -118,7 +131,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "58639ba8-b41f-426d-b91f-1f4380f3d9a4")
+		(uuid "d21b7e7b-d940-46bb-bb39-c1551e145a4b")
 	)
 	(fp_line
 		(start -2.2 1.85)
@@ -128,7 +141,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "7bb14e04-517e-4b8a-b208-5190f3da82dc")
+		(uuid "77f1f85d-beeb-4fbc-880c-c202d678f450")
 	)
 	(fp_line
 		(start 2.2 1.85)
@@ -138,7 +151,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "63ea4f62-9a52-4d34-8714-450e5d380f5b")
+		(uuid "d8bb36a7-ff46-440d-95aa-c27106441e83")
 	)
 	(fp_line
 		(start -1.5 -1.5)
@@ -148,7 +161,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "22efeaf6-1190-4a9d-a130-b83830d47832")
+		(uuid "eb06a9b1-0aee-4ceb-897b-d30e3d0150fe")
 	)
 	(fp_line
 		(start -1.5 1.5)
@@ -158,7 +171,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "3914bbcc-6ee4-41af-9458-3c009e3bbace")
+		(uuid "e12532fd-cb7a-4d87-ac71-ae0c84873282")
 	)
 	(fp_line
 		(start -1.5 1.5)
@@ -168,7 +181,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "452fedd5-562c-4804-bd77-5096de58e74f")
+		(uuid "42d7d66f-f666-4d80-8626-471e630c9f17")
 	)
 	(fp_line
 		(start 1.5 1.5)
@@ -178,19 +191,19 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "86f1ac25-efed-41f2-9621-844a6efacc37")
+		(uuid "a70c4e8f-f069-4d12-b06b-cb639d48f3c2")
 	)
 	(pad "1" smd rect
 		(at -1.15 0)
 		(size 1.6 3.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "1f184c34-aa89-4778-a56c-86d43bdad2c9")
+		(uuid "f6150a1d-4151-4ae9-b781-10f59a5b3d61")
 	)
 	(pad "2" smd rect
 		(at 1.15 0)
 		(size 1.6 3.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "a205494a-6d0f-47e6-8bde-b8f1900ad5cd")
+		(uuid "3d92c59a-ed4e-47d6-a62d-cf47e1763572")
 	)
 	(embedded_fonts no)
 	(model "${CERN_3DMODEL_DIR}/IND_MURATA_LQH3NPN.stp"

@@ -1,0 +1,19 @@
+# Claude AI configuration
+/.claude/**
+/.claude/settings.json
+
+# Local shell history
+.tools/
+.tools/**
+
+# VS Code settings
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+
+# temporary files under '/temp' folder
+temp/
+temp/**
